@@ -359,6 +359,7 @@ model BlockchainBinding {
 }
 
 model TradeDocument {
+  nftReward NftReward?
   id String @id @default(uuid()) @db.Uuid
   companyId String @db.Uuid
   actorId String @db.Uuid
@@ -416,4 +417,25 @@ model WalletChallenge {
   createdAt DateTime @default(now())
   @@index([expiresAt])
   @@map("wallet_challenges")
+}
+model NftReward {
+  id String @id @default(uuid()) @db.Uuid
+  companyId String @db.Uuid
+  saleId String @unique @db.Uuid
+  recipient String @db.VarChar(44)
+  collection String @db.VarChar(44)
+  uri String @db.VarChar(200)
+  name String @db.VarChar(100)
+  saleHash String @db.Char(64)
+  assetAddress String? @unique @db.VarChar(44)
+  status String @default("PENDING") @db.VarChar(16)
+  attempts Int @default(0)
+  availableAt DateTime @default(now())
+  lastError String? @db.VarChar(80)
+  confirmedAt DateTime?
+  createdAt DateTime @default(now())
+  sale TradeDocument @relation(fields:[saleId,companyId],references:[id,companyId],onDelete:Restrict)
+  @@unique([saleId,companyId])
+  @@index([companyId,status,availableAt])
+  @@map("nft_rewards")
 }

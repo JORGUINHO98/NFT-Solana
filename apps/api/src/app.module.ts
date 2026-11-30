@@ -1,3 +1,4 @@
+import {NftModule} from "./modules/nft/module";
 import { TradeModule } from "./modules/trade/module";
 import { DashboardModule } from "./modules/dashboard/module";
 import { BlockchainModule } from "./modules/blockchain/module";
@@ -23,7 +24,7 @@ import { InventoryModule } from "./modules/inventory/module";
 import { MovementsModule } from "./modules/movements/module";
 import { AuditModule } from "./modules/audit/module";
 @Module({
-  imports:[TradeModule,DashboardModule,BlockchainModule,DatabaseModule,ThrottlerModule.forRoot([{ttl:60000,limit:120}]),HealthModule,AuthModule,UsersModule,RolesModule,CompaniesModule,ProductsModule,CategoriesModule,BrandsModule,VehiclesModule,SuppliersModule,WarehousesModule,BatchesModule,InventoryModule,MovementsModule,AuditModule],
+  imports:[NftModule,TradeModule,DashboardModule,BlockchainModule,DatabaseModule,ThrottlerModule.forRoot([{ttl:60000,limit:120}]),HealthModule,AuthModule,UsersModule,RolesModule,CompaniesModule,ProductsModule,CategoriesModule,BrandsModule,VehiclesModule,SuppliersModule,WarehousesModule,BatchesModule,InventoryModule,MovementsModule,AuditModule],
   providers:[{provide:APP_GUARD,useClass:ThrottlerGuard},{provide:APP_GUARD,useClass:AccessGuard},{provide:APP_FILTER,useClass:DatabaseErrorsFilter}],
 })
 export class AppModule {}

@@ -34,6 +34,6 @@ export function Workspace({section}:{section:Section}){
  </main></div>
  {form&&(form.section==="compras"||form.section==="ventas"?<TradeForm section={form.section} currency={currency} onClose={()=>setForm(null)} onSaved={saved}/>:<RecordForm section={form.section} item={form.item} onClose={()=>setForm(null)} onSaved={saved}/>)}
  {compat&&<Compatibility product={compat} canWrite={can("catalog:write")} onClose={()=>setCompat(null)}/>}
- {detail&&<Detail section={section} item={detail} currency={currency} canRetry={can("users:manage")} onClose={()=>setDetail(null)} onChanged={()=>setRevision(r=>r+1)}/>}
+ {detail&&<Detail section={section} item={detail} currency={currency} canRetry={can("users:manage")} canIssueNft={can("sales:write")} onClose={()=>setDetail(null)} onChanged={()=>setRevision(r=>r+1)}/>}
  </div>;
 }

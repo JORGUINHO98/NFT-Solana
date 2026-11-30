@@ -1,6 +1,6 @@
 {
   "name": "repuchain",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "packageManager": "pnpm@10.34.9",
   "engines": {
@@ -39,7 +39,10 @@
     "blockchain:worker": "node apps/api/dist/modules/blockchain/worker.js",
     "test:blockchain:integration": "node --env-file-if-exists=.env.test scripts/test-integration.mjs --blockchain",
     "blockchain:smoke:local": "node scripts/smoke-localnet.mjs",
-    "blockchain:deploy:devnet": "node scripts/deploy-devnet.mjs"
+    "blockchain:deploy:devnet": "node scripts/deploy-devnet.mjs",
+    "nft:demo:devnet": "node --env-file-if-exists=.env.test scripts/demo-nft.mjs",
+    "nft:worker": "node apps/api/dist/modules/nft/worker.js",
+    "nft:collection": "node apps/api/dist/modules/nft/worker.js --collection"
   },
   "devDependencies": {
     "@types/node": "24.19.2",

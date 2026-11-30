@@ -1,0 +1,16 @@
+{
+  "name": "RepuChain · Certificado de compra",
+  "description": "Reconocimiento de una compra registrada en RepuChain. El identificador y el hash del registro están en los atributos on-chain del activo Core. No contiene datos personales ni importes. Activo de demostración en Devnet.",
+  "image": "https://raw.githubusercontent.com/JORGUINHO98/NFT-Solana/main/docs/nft/certificate.svg",
+  "external_url": "https://github.com/JORGUINHO98/NFT-Solana",
+  "attributes": [
+    {
+      "trait_type": "Red",
+      "value": "Solana Devnet"
+    },
+    {
+      "trait_type": "Tipo",
+      "value": "Certificado de compra"
+    }
+  ]
+}

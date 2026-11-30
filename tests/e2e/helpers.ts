@@ -31,7 +31,7 @@ export async function setup(){
   const address=socket.address();if(!address||typeof address==="string")throw new Error("No hay puerto");
   const port=address.port;await new Promise<void>(resolve=>socket.close(()=>resolve()));
   base="http://127.0.0.1:"+port+"/api/v1";
-  api=spawn(process.execPath,["dist/main.js"],{cwd:"apps/api",env:{...process.env,DATABASE_URL:process.env.TEST_DATABASE_URL!,JWT_SECRET:process.env.JWT_SECRET!,PORT:String(port),HOST:"127.0.0.1",NODE_ENV:"test"},stdio:["ignore","pipe","pipe"]});
+  api=spawn(process.execPath,["dist/main.js"],{cwd:"apps/api",env:{...process.env,DATABASE_URL:process.env.TEST_DATABASE_URL!,JWT_SECRET:process.env.JWT_SECRET!,PORT:String(port),HOST:"127.0.0.1",NODE_ENV:"test",NFT_COMPANY_ID:a.company.id},stdio:["ignore","pipe","pipe"]});
   let logs="";api.stdout?.on("data",v=>logs+=v);api.stderr?.on("data",v=>logs+=v);
   let ready=false;
   for(let i=0;i<100;i++){
