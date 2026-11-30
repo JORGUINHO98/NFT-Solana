@@ -1,5 +1,5 @@
 import {createHmac} from "node:crypto";
-export const DEVNET_GENESIS="EtWTRABZaYq6iMfeYKouRu166VU2xqa1";
+export const DEVNET_GENESIS="EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG";
 export function assetSeed(secret:Uint8Array,companyId:string,rewardId:string){
   return new Uint8Array(createHmac("sha256",secret).update("repuchain:nft:v1:"+companyId+":"+rewardId).digest());
 }

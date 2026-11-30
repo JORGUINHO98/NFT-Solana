@@ -97,7 +97,7 @@ pnpm test:integration
 
 Las nuevas pruebas cubren aislamiento de empresa, autenticación, permisos de lector, direcciones inválidas, restricciones por tipo de documento, solicitudes concurrentes, destinatario fijo y estado pendiente real. Las pruebas de política verifican derivación estable e identificación de activos distintos.
 
-Consulta [la verificación de esta versión](docs/nft/verification.md). Los recibos antiguos de `blockchain/deployments` corresponden a inventario; **no son evidencia de emisión NFT**. La [documentación de la base RepuChain](README-REPUCHAIN.md) conserva las pruebas y funciones anteriores.
+**Emisión real verificada:** [abrir NFT en Devnet](https://explorer.solana.com/address/9rASL2yVqJWXrU6CXJkChgfXqgVTRzUGEWcQQTn745Nb?cluster=devnet). Consulta [el recibo](docs/nft/devnet-receipt.json) y [la verificación de esta versión](docs/nft/verification.md). Los recibos antiguos de `blockchain/deployments` corresponden a inventario; **no son evidencia de emisión NFT**. La [documentación de la base RepuChain](README-REPUCHAIN.md) conserva las pruebas y funciones anteriores.
 
 ## Límites de esta versión
 

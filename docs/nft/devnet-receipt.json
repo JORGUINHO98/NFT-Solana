@@ -1,0 +1,15 @@
+{
+  "network": "devnet",
+  "kind": "synthetic-sale-demo",
+  "confirmedAt": "2026-11-30T00:50:51.570Z",
+  "companyId": "ed7ccd80-2b2d-4e97-a38c-4d791385fb4e",
+  "saleId": "998b6f77-9242-4632-8f0b-805f7879780f",
+  "certificateId": "ea166858-4f85-42d3-a02b-de8149cdcd21",
+  "collection": "VETNN5swMkNUEf8RKhrCFwf2aHNDbBqyb3qDRn1Vue6",
+  "asset": "9rASL2yVqJWXrU6CXJkChgfXqgVTRzUGEWcQQTn745Nb",
+  "owner": "DvPk4NiE9vPZmR1TxE4C5X23stk7n2oTtcrVMW6Rqjq2",
+  "metadataUri": "https://raw.githubusercontent.com/JORGUINHO98/NFT-Solana/main/docs/nft/certificate.json",
+  "explorer": "https://explorer.solana.com/address/9rASL2yVqJWXrU6CXJkChgfXqgVTRzUGEWcQQTn745Nb?cluster=devnet",
+  "repeatedRequestReturnedSameAsset": true,
+  "recoveredExistingAssetAfterRetry": true
+}
